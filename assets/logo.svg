@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="NOME DA SUA LOJA">
+  <g fill="none" stroke="#E2D4BF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 45 192 87v88l-72 42-72-42V87z"/>
+    <path d="M48 87l72 42 72-42M120 129v88" opacity=".55"/>
+  </g>
+  <text x="242" y="108" fill="#B9A88F" font-family="Segoe UI, Arial, sans-serif" font-size="44" letter-spacing="8">NOME DA</text>
+  <text x="238" y="200" fill="#F4EDE2" font-family="Segoe UI, Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="1">SUA LOJA <tspan fill="#E0A277">3D</tspan></text>
+</svg>

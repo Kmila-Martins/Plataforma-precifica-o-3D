@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Precificação 3D</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#/painel" id="brandLink" aria-label="Página inicial">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 8v16l-14 8-14-8V14z"/><path d="M10 14l14 8 14-8M24 22v16" opacity=".55"/></svg>
+        </span>
+        <span class="brand-name" id="brandName">NOME DA SUA LOJA</span>
+      </a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#/painel" data-nav="painel"><span class="nav-ico" data-icon="grid"></span>Visão geral</a>
+        <a href="#/produtos" data-nav="produtos"><span class="nav-ico" data-icon="box"></span>Produtos</a>
+        <a href="#/vendas" data-nav="vendas"><span class="nav-ico" data-icon="cart"></span>Vendas</a>
+        <a href="#/config" data-nav="config"><span class="nav-ico" data-icon="settings"></span>Configurações</a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="storage-note">
+          <span class="dot-live"></span>
+          <span>Dados salvos neste navegador</span>
+        </div>
+        <button class="btn btn-ghost-light btn-sm" type="button" data-action="backup">
+          <span data-icon="download"></span> Fazer backup
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <main class="view" id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="js/seed.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/sales.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

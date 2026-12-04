@@ -1,0 +1,19 @@
+# Backups e dados locais
+loja3d-backup-*.json
+homelab3d-backup-*.json
+backups/
+*.xlsx
+*.xls
+*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Logs
+*.log
